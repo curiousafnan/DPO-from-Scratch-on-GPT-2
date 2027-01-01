@@ -1,0 +1,324 @@
+{
+  "beta": 0.1,
+  "checkpoint": "data\\sft_results\\20261218_103206_59bf00\\sft_masked_best",
+  "tests": {
+    "step_zero": {
+      "loss": 0.6931471824645996,
+      "accuracy": 0.0,
+      "chosen_log_ratio": 0.0,
+      "rejected_log_ratio": 0.0,
+      "gap": 0.0,
+      "drift": 0.0,
+      "pairs": [
+        {
+          "prompt": "What is 9 + 4?",
+          "policy_chosen_logprob": -26.157699584960938,
+          "policy_rejected_logprob": -28.983524322509766,
+          "reference_chosen_logprob": -26.157699584960938,
+          "reference_rejected_logprob": -28.983524322509766,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "What is 15 - 6?",
+          "policy_chosen_logprob": -23.248401641845703,
+          "policy_rejected_logprob": -22.823036193847656,
+          "reference_chosen_logprob": -23.248401641845703,
+          "reference_rejected_logprob": -22.823036193847656,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "Which animal gives milk on a farm?",
+          "policy_chosen_logprob": -22.528751373291016,
+          "policy_rejected_logprob": -35.28717803955078,
+          "reference_chosen_logprob": -22.528751373291016,
+          "reference_rejected_logprob": -35.28717803955078,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "What color is fresh grass?",
+          "policy_chosen_logprob": -23.337825775146484,
+          "policy_rejected_logprob": -29.51641082763672,
+          "reference_chosen_logprob": -23.337825775146484,
+          "reference_rejected_logprob": -29.51641082763672,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "What is the capital of Italy?",
+          "policy_chosen_logprob": -16.442289352416992,
+          "policy_rejected_logprob": -29.30945587158203,
+          "reference_chosen_logprob": -16.442289352416992,
+          "reference_rejected_logprob": -29.30945587158203,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "How many hours are in a day?",
+          "policy_chosen_logprob": -29.2036190032959,
+          "policy_rejected_logprob": -30.419740676879883,
+          "reference_chosen_logprob": -29.2036190032959,
+          "reference_rejected_logprob": -30.419740676879883,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "Which device measures body weight?",
+          "policy_chosen_logprob": -35.53723907470703,
+          "policy_rejected_logprob": -41.37220001220703,
+          "reference_chosen_logprob": -35.53723907470703,
+          "reference_rejected_logprob": -41.37220001220703,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        },
+        {
+          "prompt": "What does a keyboard do?",
+          "policy_chosen_logprob": -28.725791931152344,
+          "policy_rejected_logprob": -22.739032745361328,
+          "reference_chosen_logprob": -28.725791931152344,
+          "reference_rejected_logprob": -22.739032745361328,
+          "chosen_log_ratio": 0.0,
+          "rejected_log_ratio": 0.0,
+          "gap": 0.0,
+          "correct": false,
+          "loss": 0.6931471824645996,
+          "drift": 0.0
+        }
+      ]
+    },
+    "steps": 48,
+    "epoch_losses": [
+      0.6953934989869595,
+      0.4200141588225961,
+      0.26258434914052486
+    ],
+    "gap_test": {
+      "before": 0.0,
+      "after_four_steps": 4.88636589050293
+    },
+    "reference_unchanged": true
+  },
+  "validation": {
+    "loss": 0.5733558312058449,
+    "accuracy": 0.75,
+    "chosen_log_ratio": -5.811705589294434,
+    "rejected_log_ratio": -8.956342458724976,
+    "gap": 3.144636869430542,
+    "drift": 1.0959821636714633,
+    "pairs": [
+      {
+        "prompt": "What is 9 + 4?",
+        "policy_chosen_logprob": -37.140892028808594,
+        "policy_rejected_logprob": -51.33348846435547,
+        "reference_chosen_logprob": -26.157699584960938,
+        "reference_rejected_logprob": -28.983524322509766,
+        "chosen_log_ratio": -10.983192443847656,
+        "rejected_log_ratio": -22.349964141845703,
+        "gap": 11.366771697998047,
+        "correct": true,
+        "loss": 0.27830085158348083,
+        "drift": 2.380939756120954
+      },
+      {
+        "prompt": "What is 15 - 6?",
+        "policy_chosen_logprob": -41.62055969238281,
+        "policy_rejected_logprob": -36.58891296386719,
+        "reference_chosen_logprob": -23.248401641845703,
+        "reference_rejected_logprob": -22.823036193847656,
+        "chosen_log_ratio": -18.37215805053711,
+        "rejected_log_ratio": -13.765876770019531,
+        "gap": -4.606281280517578,
+        "correct": false,
+        "loss": 0.9497523307800293,
+        "drift": 2.295573915754046
+      },
+      {
+        "prompt": "Which animal gives milk on a farm?",
+        "policy_chosen_logprob": -29.064353942871094,
+        "policy_rejected_logprob": -46.249000549316406,
+        "reference_chosen_logprob": -22.528751373291016,
+        "reference_rejected_logprob": -35.28717803955078,
+        "chosen_log_ratio": -6.535602569580078,
+        "rejected_log_ratio": -10.961822509765625,
+        "gap": 4.426219940185547,
+        "correct": true,
+        "loss": 0.496128112077713,
+        "drift": 1.2498160770961217
+      },
+      {
+        "prompt": "What color is fresh grass?",
+        "policy_chosen_logprob": -24.564350128173828,
+        "policy_rejected_logprob": -32.268245697021484,
+        "reference_chosen_logprob": -23.337825775146484,
+        "reference_rejected_logprob": -29.51641082763672,
+        "chosen_log_ratio": -1.2265243530273438,
+        "rejected_log_ratio": -2.7518348693847656,
+        "gap": 1.5253105163574219,
+        "correct": true,
+        "loss": 0.6197870373725891,
+        "drift": 0.28416851588657926
+      },
+      {
+        "prompt": "What is the capital of Italy?",
+        "policy_chosen_logprob": -22.039278030395508,
+        "policy_rejected_logprob": -40.6956901550293,
+        "reference_chosen_logprob": -16.442289352416992,
+        "reference_rejected_logprob": -29.30945587158203,
+        "chosen_log_ratio": -5.596988677978516,
+        "rejected_log_ratio": -11.386234283447266,
+        "gap": 5.78924560546875,
+        "correct": true,
+        "loss": 0.445006787776947,
+        "drift": 1.2130873543875558
+      },
+      {
+        "prompt": "How many hours are in a day?",
+        "policy_chosen_logprob": -27.98995018005371,
+        "policy_rejected_logprob": -29.042749404907227,
+        "reference_chosen_logprob": -29.2036190032959,
+        "reference_rejected_logprob": -30.419740676879883,
+        "chosen_log_ratio": 1.2136688232421875,
+        "rejected_log_ratio": 1.3769912719726562,
+        "gap": -0.16332244873046875,
+        "correct": false,
+        "loss": 0.7013466954231262,
+        "drift": 0.14392556084526908
+      },
+      {
+        "prompt": "Which device measures body weight?",
+        "policy_chosen_logprob": -36.127784729003906,
+        "policy_rejected_logprob": -48.405357360839844,
+        "reference_chosen_logprob": -35.53723907470703,
+        "reference_rejected_logprob": -41.37220001220703,
+        "chosen_log_ratio": -0.590545654296875,
+        "rejected_log_ratio": -7.0331573486328125,
+        "gap": 6.4426116943359375,
+        "correct": true,
+        "loss": 0.4220274090766907,
+        "drift": 0.5445502144949776
+      },
+      {
+        "prompt": "What does a keyboard do?",
+        "policy_chosen_logprob": -33.12809371948242,
+        "policy_rejected_logprob": -27.517873764038086,
+        "reference_chosen_logprob": -28.725791931152344,
+        "reference_rejected_logprob": -22.739032745361328,
+        "chosen_log_ratio": -4.402301788330078,
+        "rejected_log_ratio": -4.778841018676758,
+        "gap": 0.3765392303466797,
+        "correct": true,
+        "loss": 0.6744974255561829,
+        "drift": 0.6557959147862026
+      }
+    ]
+  },
+  "length_test": {
+    "loss": 0.35054441168904305,
+    "accuracy": 1.0,
+    "chosen_log_ratio": 0.8176567885093391,
+    "rejected_log_ratio": -10.845678329467773,
+    "gap": 11.663335117977113,
+    "drift": 0.4583291174048208,
+    "pairs": [
+      {
+        "prompt": "What is the capital of France?",
+        "policy_chosen_logprob": -0.017118727788329124,
+        "policy_rejected_logprob": -121.5789566040039,
+        "reference_chosen_logprob": -0.01570705696940422,
+        "reference_rejected_logprob": -98.76405334472656,
+        "chosen_log_ratio": -0.0014116708189249039,
+        "rejected_log_ratio": -22.814903259277344,
+        "gap": 22.81349158845842,
+        "correct": true,
+        "loss": 0.09725946187973022,
+        "drift": 0.5705490403342992
+      },
+      {
+        "prompt": "How many days are in a week?",
+        "policy_chosen_logprob": -14.076374053955078,
+        "policy_rejected_logprob": -101.49497985839844,
+        "reference_chosen_logprob": -12.900726318359375,
+        "reference_rejected_logprob": -97.62760162353516,
+        "chosen_log_ratio": -1.1756477355957031,
+        "rejected_log_ratio": -3.8673782348632812,
+        "gap": 2.691730499267578,
+        "correct": true,
+        "loss": 0.5675902366638184,
+        "drift": 0.23903640111287433
+      },
+      {
+        "prompt": "Which planet is known as the Red Planet?",
+        "policy_chosen_logprob": -0.026715269312262535,
+        "policy_rejected_logprob": -121.59169006347656,
+        "reference_chosen_logprob": -0.018962739035487175,
+        "reference_rejected_logprob": -102.38260650634766,
+        "chosen_log_ratio": -0.00775253027677536,
+        "rejected_log_ratio": -19.209083557128906,
+        "gap": 19.20133102685213,
+        "correct": true,
+        "loss": 0.13679011166095734,
+        "drift": 0.4185578392656601
+      },
+      {
+        "prompt": "What is 6 multiplied by 6?",
+        "policy_chosen_logprob": -4.237185955047607,
+        "policy_rejected_logprob": -98.83140563964844,
+        "reference_chosen_logprob": -8.692625045776367,
+        "reference_rejected_logprob": -101.34005737304688,
+        "chosen_log_ratio": 4.45543909072876,
+        "rejected_log_ratio": 2.5086517333984375,
+        "gap": 1.9467873573303223,
+        "correct": true,
+        "loss": 0.6005378365516663,
+        "drift": 0.6051731889064496
+      }
+    ]
+  },
+  "generations": [
+    {
+      "prompt": "What is 9 + 4?",
+      "answer": "\n6",
+      "stopped": true
+    },
+    {
+      "prompt": "What is the capital of Italy?",
+      "answer": "\nRome.",
+      "stopped": true
+    },
+    {
+      "prompt": "What does a keyboard do?",
+      "answer": "\nA key.",
+      "stopped": true
+    }
+  ]
+}

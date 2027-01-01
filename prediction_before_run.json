@@ -1,0 +1,38 @@
+{
+  "status": "Hypotheses written before training; editable before the first run, not measurements.",
+  "step_zero": {
+    "loss": 0.693147,
+    "strict_preference_accuracy": 0.0,
+    "chosen_log_ratio": 0.0,
+    "rejected_log_ratio": 0.0,
+    "drift": 0.0
+  },
+  "drift_definition": "Mean absolute sequence log-ratio per completion token, across both answers on validation; not exact KL divergence.",
+  "beta_hypotheses": {
+    "0.1": {
+      "validation_accuracy": 0.625,
+      "drift": "largest of the three (tentative)",
+      "length_test_correct_out_of_4": 2,
+      "chosen_log_ratio_direction": "positive",
+      "rejected_log_ratio_direction": "negative",
+      "rough_drift_prediction_nats_per_token": 0.2
+    },
+    "0.5": {
+      "validation_accuracy": 0.75,
+      "drift": "intermediate (tentative)",
+      "length_test_correct_out_of_4": 3,
+      "chosen_log_ratio_direction": "positive",
+      "rejected_log_ratio_direction": "negative",
+      "rough_drift_prediction_nats_per_token": 0.1
+    },
+    "2.0": {
+      "validation_accuracy": 0.625,
+      "drift": "smallest of the three (tentative)",
+      "length_test_correct_out_of_4": 2,
+      "chosen_log_ratio_direction": "positive but smaller",
+      "rejected_log_ratio_direction": "negative",
+      "rough_drift_prediction_nats_per_token": 0.05
+    }
+  },
+  "reasoning": "The DPO gap should rise on the initial training pairs. Both log-ratios can decrease while the preference gap rises; a positive chosen log-ratio is only a prediction. A higher beta theoretically constrains optimal policy deviation more strongly, but realized drift under fixed finite-step training is not guaranteed to follow this order."
+}
